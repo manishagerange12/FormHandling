@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LinkedIn | Welcome</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Inter', sans-serif;
+    }
+
+    body {
+        background-color: #f3f6f8;
+        color: #1f1f1f;
+    }
+
+    header {
+        background: white;
+        padding: 15px 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .logo {
+        font-size: 28px;
+        font-weight: 700;
+        color: #0A66C2;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: #555;
+        font-weight: 500;
+        transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+        color: #0A66C2;
+    }
+
+    .hero {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 80px 8%;
+        flex-wrap: wrap;
+    }
+
+    .hero-text {
+        max-width: 500px;
+    }
+
+    .hero-text h1 {
+        font-size: 48px;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: #0A66C2;
+    }
+
+    .hero-text p {
+        font-size: 18px;
+        margin-bottom: 30px;
+        color: #444;
+    }
+
+    .signup-btn {
+        padding: 14px 30px;
+        background: #0A66C2;
+        color: white;
+        border: none;
+        border-radius: 30px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+        box-shadow: 0 4px 14px rgba(10,102,194,0.3);
+    }
+
+    .signup-btn:hover {
+        background: #004182;
+        transform: translateY(-2px);
+    }
+
+    .hero img {
+        max-width: 500px;
+        width: 100%;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: white;
+        margin-top: 50px;
+        font-size: 14px;
+        color: #777;
+    }
+
+    @media(max-width: 900px){
+        .hero {
+            flex-direction: column;
+            text-align: center;
+        }
+        .hero-text h1 {
+            font-size: 36px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">LinkedIn</div>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Discover</a></li>
+            <li><a href="#">People</a></li>
+            <li><a href="#">Learning</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Welcome to Your Professional Community</h1>
+        <p>Connect with professionals, grow your career, and explore opportunities worldwide.</p>
+        <a class="signup-btn" href="/signup">Sign Up</a>
+    </div>
+    <img src="https://cdn-icons-png.flaticon.com/512/906/906343.png" alt="Professional Network">
+</section>
+
+<footer>
+    © 2026 LinkedIn Clone. All rights reserved.
+</footer>
+
+</body>
+</html>

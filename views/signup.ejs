@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up</title>
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: linear-gradient(135deg, #0A66C2, #004182);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .signup-container {
+        background: #ffffff;
+        padding: 40px;
+        border-radius: 10px;
+        width: 100%;
+        max-width: 400px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .signup-container h2 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #0A66C2;
+    }
+
+    .form-group {
+        margin-bottom: 15px;
+    }
+
+    .form-group label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        width: 100%;
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+
+    .form-group textarea {
+        resize: none;
+        height: 80px;
+    }
+
+    .signup-btn {
+        width: 100%;
+        padding: 12px;
+        background: #0A66C2;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.3s ease;
+    }
+
+    .signup-btn:hover {
+        background: #004182;
+    }
+
+    .footer-text {
+        text-align: center;
+        margin-top: 15px;
+        font-size: 14px;
+    }
+
+    .footer-text a {
+        color: #0A66C2;
+        text-decoration: none;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+
+<div class="signup-container">
+    <h2>Create Account</h2>
+    <form action="/saveform" method="get">
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="username" name="username" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="useremail" name="useremail" placeholder="Enter your email" required>
+        </div>
+
+         <div class="form-group">
+            <label for="email">Password <sub style="font-weight: bold;color:red ;"></sub>*</sub></label>
+            <input type="password" id="userpassword" name="userpassword" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="address">Address</label>
+            <textarea id="useraddress" name="useraddress" placeholder="Enter your address" required></textarea>
+        </div>
+        
+        <button type="submit" class="signup-btn">Sign Up</button>
+    </form>
+
+    <div class="footer-text">
+        Already have an account? <a href="#">Login</a>
+    </div>
+</div>
+
+</body>
+</html>
